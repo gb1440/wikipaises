@@ -37,11 +37,3 @@ npm install
 npm run dev
 ```
 
-## 📦 Deploy no Vercel
-
-O projeto está otimizado para deploy automático no Vercel. 
-Cada push para a branch `main` resultará em uma nova versão online.
-
----
-
-Desenvolvido com ❤️ por [Gabriel Brandão](https://github.com/gabrielbrandao)
