@@ -1,0 +1,41 @@
+.bloco {
+  background: var(--cinza-claro);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icone {
+  font-size: 1.4rem;
+  width: 40px;
+  height: 40px;
+  background: var(--branco);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  flex-shrink: 0;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.label {
+  font-size: 0.71rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--cinza-texto);
+}
+
+.valor {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--texto-principal);
+}

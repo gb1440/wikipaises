@@ -1,0 +1,43 @@
+.footer {
+  background-color: var(--azul-escuro);
+  color: rgba(255,255,255,0.5);
+  padding: 28px 40px;
+  margin-top: auto;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nome {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--branco);
+  margin-bottom: 4px;
+}
+
+.nome span {
+  color: var(--dourado);
+}
+
+.sub {
+  font-size: 0.78rem;
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.links a:hover {
+  color: var(--branco);
+}
